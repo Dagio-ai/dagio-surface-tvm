@@ -63,3 +63,14 @@ The project's current design goal is to make the ML compiler accessible by enabl
 transformations to be customizable in Python and bringing a cross-level representation that can jointly
 optimize computational graphs, tensor programs, and libraries. The project is also a foundation
 infra for building Python-first vertical compilers for domains, such as LLMs.
+
+## Dagio Surface development
+
+This Dagio fork is an upstream maintenance owner for the upstream machine-learning compiler/runtime.
+It is not a required checkout for normal Surface Desktop development. Core's selected
+package versions and archive integrities determine the running code; cloning this fork
+does not activate a different runtime.
+
+Use the [Desktop developer guide](https://github.com/Dagio-ai/dagio-surface-desktop/blob/development/docs/development.md) for the minimum setup.
+The upstream build instructions, contribution rules and licences above remain applicable
+when working on this fork.
